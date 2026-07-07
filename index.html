@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roman Numerals Matching Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>🏛️ Roman Match Master</h1>
+        <p class="subtitle">จับคู่ตัวเลขโรมันและตัวเลขอารบิกให้ถูกต้อง</p>
+
+        <div class="score-board">
+            <div class="score-item">พลิกการ์ด: <span id="flips">0</span> ครั้ง</div>
+            <div class="score-item">คะแนน: <span id="matches">0</span> / 8</div>
+        </div>
+
+        <div class="game-grid" id="gameGrid">
+            </div>
+
+        <button id="restartBtn" class="btn">เริ่มเกมใหม่</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
